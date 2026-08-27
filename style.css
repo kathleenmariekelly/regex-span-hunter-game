@@ -1,0 +1,24 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #14161a;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 16px 0;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+#game-container {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+canvas {
+  display: block;
+}
